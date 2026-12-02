@@ -117,7 +117,7 @@ This dashboard can help customer support teams:
 
 ## 🖼️ Dashboard Preview
 
-![Customer Support Analytics Dashboard](Images/customer_support_dashboard.png)
+![Customer Support Analytics Dashboard](Capture.PNG)
 
 ## 📁 Project Structure
 
